@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/0d89c538-5e5b-49f2-b3c8-aca4d8c29f77
+
+
+
 # Digital Banking — Application Bancaire avec Agent IA
 
 Application web de gestion de comptes bancaires développée avec **Spring Boot 3**, **Angular 17**, **Spring AI** et **Spring Security 6 (JWT)**.
